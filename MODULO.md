@@ -203,49 +203,6 @@ El informe completo **SenCTINEL** (`cti_express.py` + `senCTInel_streamlit_app.p
 
 ---
 
-## Mensaje para grupo de Telegram
-
-Copia y pega el bloque siguiente (puedes acortar o adaptar el tono):
-
----
-
-```
-🔍 OSINT Users Unify XXL — nuevo módulo SenCTINEL
-
-Hemos añadido un módulo autónomo para buscar usuarios en redes sociales (Sherlock + Maigret + Socialscan) y exportar resultados en Excel, CSV y HTML.
-
-📂 Carpeta: OSINTusers-Unify-XXL/
-🔗 Motor: modules/username_discovery.py (mismo que el informe CTI Express)
-
-Qué hace:
-• Recibe usernames (con o sin @)
-• Unifica y deduplica perfiles entre herramientas
-• Verifica URLs (DNS + HTTP 200 = perfil verificado)
-• Genera Excel, CSV, HTML, JSON y manifest
-
-Cómo probar (rápido):
-Linux → cd OSINTusers-Unify-XXL && ./run.sh --smoke
-Windows → 0-RUN-CLI.bat --smoke
-
-Ejemplo real:
-./run.sh --client TEST --users usuario1,usuario2 --timeout 15
-
-🙏 Pedimos ayuda al grupo para:
-1. Probar en distintos SO (Windows / Linux) y confirmar que sherlock, maigret y socialscan aparecen como OK en --smoke
-2. Revisar dependencias pip (requirements.txt) y reportar si falta algo en vuestro entorno
-3. Lanzar búsquedas con usuarios de prueba y comentar si los exports (xlsx/csv/html) se generan bien
-4. Avisar de timeouts, falsos negativos o errores de parseo de alguna herramienta
-
-Si algo falla, indicad:
-• SO y versión de Python
-• Salida de --smoke
-• Comando usado y mensaje de error (captura o texto)
-
-Gracias por echar un ojo 🚀 Cualquier feedback nos ayuda a dejarlo estable antes de usarlo en cliente.
-```
-
----
-
 ## Contacto / feedback
 
 Documentar incidencias con:
